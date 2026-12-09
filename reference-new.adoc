@@ -18,7 +18,7 @@ Cloud Volumes ONTAP 9.11.1 includes new enhancements.
 Additional features and enhancements are also introduced in the latest versions of NetApp Console. See the https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html[Cloud Volumes ONTAP^] for details.
 
 == 9.11.1P20HF1 (7 December 2026)
-The 9.11.1 P20HF1 patch is now available for Cloud Volumes ONTAP for all cloud providers. This patch is compatible with ONTAP hotfix for 9.12.1.
+The 9.11.1 P20HF1 patch is now available for Cloud Volumes ONTAP for all cloud providers. This patch is compatible with ONTAP hotfix for 9.11.1.
 
 For your Cloud Volumes ONTAP systems, you might be prompted to upgrade to this hotfix in the Console. However, this hotfix is supported only when the Console agent version is 4.12.0 or later. If the Console agent version is earlier than 4.12.0, ignore the prompt.
 
